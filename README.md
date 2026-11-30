@@ -1,6 +1,6 @@
 # Sovereign JPA & Hibernate 7 Labs
 
-The finished code for every lab of the Udemy course **Master Sovereign JPA & Hibernate 7 Architecture** by Bayt Al Hikmah.
+The finished code for every lab of the Udemy course **[Master Sovereign JPA & Hibernate 7 Architecture](https://www.udemy.com/course/enterprise-persistence/)** by Bayt Al Hikmah.
 
 One Spring Boot project, `sovereign-persistence` (an online shop), grows from Lab 1 to Lab 100. Each lab ends with a Git tag (`lab-01` … `lab-100`) that holds the project exactly as it is at the end of that lab.
 
@@ -146,3 +146,7 @@ Local passwords, certificates, snapshots and logs are created by the labs and ar
 - [Lab 98: Tuning Global Read Latency across Multi-Region Clusters](https://github.com/baytalhikmah2026/sovereign-jpa-hibernate-labs/tree/lab-98)
 - [Lab 99: Capstone Pre-Flight – Final Architecture Penetration Test](https://github.com/baytalhikmah2026/sovereign-jpa-hibernate-labs/tree/lab-99)
 - [Lab 100: The Sovereign Global E-Commerce Data Grid](https://github.com/baytalhikmah2026/sovereign-jpa-hibernate-labs/tree/lab-100)
+
+## 🎓 The full course
+
+The videos and the full step-by-step guide for every lab are in the Udemy course [Master Sovereign JPA & Hibernate 7 Architecture](https://www.udemy.com/course/enterprise-persistence/) by Bayt Al Hikmah.
