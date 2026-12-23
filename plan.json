@@ -1,0 +1,192 @@
+{
+ "project": "sovereign-persistence",
+ "setup": [],
+ "setup_windows": [],
+ "env": {
+  "JAVA_HOME": "$JAVA_HOME_25_X64"
+ },
+ "overlay": [],
+ "labs": [
+  {
+   "n": 26,
+   "blocks": [
+    {
+     "id": "26.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=JpqlProjectionTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "blocks": [
+    {
+     "id": "27.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=CriteriaSearchTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "blocks": [
+    {
+     "id": "28.1",
+     "code": "sh ./mvnw -B -ntp -q compile",
+     "timeout": 300
+    },
+    {
+     "id": "28.2",
+     "code": "ls target/generated-sources/annotations/com/baytalhikmah/sovereign/domain",
+     "timeout": 300
+    },
+    {
+     "id": "28.3",
+     "code": "sh ./mvnw -B -ntp test -Dtest=MetamodelTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "blocks": [
+    {
+     "id": "29.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=JoinPlanTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "blocks": [
+    {
+     "id": "30.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=AggregationTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "blocks": [
+    {
+     "id": "31.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=SubqueryTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "blocks": [
+    {
+     "id": "32.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=NativeSqlTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "blocks": [
+    {
+     "id": "33.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=StoredProcedureTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "blocks": [
+    {
+     "id": "34.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=KeysetPaginationTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "blocks": [
+    {
+     "id": "35.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=StreamingTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "blocks": [
+    {
+     "id": "36.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=QueryTimeoutTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "blocks": [
+    {
+     "id": "37.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=QueryHintTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "blocks": [
+    {
+     "id": "38.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=DtoProjectionTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "blocks": [
+    {
+     "id": "39.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=RecursiveCteTest",
+     "timeout": 300
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "blocks": [
+    {
+     "id": "40.1",
+     "code": "sh ./mvnw -B -ntp test -Dtest=StatementCacheTest",
+     "timeout": 300
+    },
+    {
+     "id": "40.2",
+     "code": "sh ./mvnw -B -ntp test",
+     "timeout": 300
+    }
+   ]
+  }
+ ],
+ "windows": [],
+ "suite": {
+  "run": [
+   "sh ./mvnw -B -ntp test"
+  ],
+  "tags": [
+   "lab-10",
+   "lab-25",
+   "lab-40",
+   "lab-55",
+   "lab-70",
+   "lab-85",
+   "lab-95",
+   "lab-100"
+  ]
+ }
+}
